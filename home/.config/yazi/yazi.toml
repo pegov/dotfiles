@@ -1,0 +1,14 @@
+[[plugin.prepend_fetchers]]
+group = "git1"
+id  = "git"
+url = "*"
+run = "git"
+
+[[plugin.prepend_fetchers]]
+group = "git2"
+id  = "git"
+url = "*/"
+run = "git"
+
+[tasks]
+suppress_preload = true
