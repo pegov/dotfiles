@@ -1,0 +1,7 @@
+gui:
+  showRandomTip: false
+  showCommandLog: false
+  useHunkModeInDiffView: false
+git:
+  autoFetch: false
+  autoRefresh: false
