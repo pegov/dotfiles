@@ -1,5 +1,5 @@
 function get_local_path(plugin_name)
-  return 'file://' .. vim.fn.expand('~/.local/share/nvim-plugins/' .. plugin_name)
+  return 'file://' .. vim.fn.expand('~/.local/share/nvim/plugins/' .. plugin_name)
 end
 
 local hooks = function(ev)
