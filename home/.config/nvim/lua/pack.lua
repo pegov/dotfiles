@@ -21,7 +21,6 @@ local plugins = {
   { src = get_local_path("gitsigns.nvim"),             version = "dd3f588bacbeb041be6facf1742e42097f62165d" },
   { src = get_local_path("fidget.nvim"),               version = "82404b196e73a00b1727a91903beef5ddc319d22" },
   { src = get_local_path("indent-blankline.nvim"),     version = "d28a3f70721c79e3c5f6693057ae929f3d9c0a03" },
-  { src = get_local_path("LuaSnip"),                   version = "4ae8f317f67ad369f667ff3d7358d437f95dfd98" },
   { src = get_local_path("blink.cmp"),                 version = "78336bc89ee5365633bcf754d93df01678b5c08f" },
 }
 
